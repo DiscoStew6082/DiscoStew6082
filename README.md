@@ -29,6 +29,18 @@ What it demonstrates:
 
 Repo: <https://github.com/DiscoStew6082/youtube-channel-searcher-and-playlist-maker>
 
+### [ObviousSaveMD](https://github.com/DiscoStew6082/ObviousSaveMD) — native macOS Markdown editor
+
+A SwiftUI/AppKit desktop editor that keeps Markdown as plain text, builds a Finder-launchable `.app`, and treats hostile file intake as a first-class design boundary.
+
+What it demonstrates:
+
+- **Native macOS UX:** SwiftUI app shell with AppKit `NSTextView` editing behavior.
+- **File-safety boundaries:** rejects symlinks, special files, oversized files, NUL bytes, and invalid UTF-8 before loading content.
+- **Tested desktop edge cases:** Swift Testing coverage for document state, stale async opens, save flows, and paste behavior.
+
+Repo: <https://github.com/DiscoStew6082/ObviousSaveMD>
+
 ## Current focus
 
 Building practical AI systems that make model behavior inspectable: grounded answers, reliable fallbacks, provenance, evals, accessibility, and local-first automation.
