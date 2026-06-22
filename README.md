@@ -17,6 +17,18 @@ What it demonstrates:
 
 Repo: <https://github.com/DiscoStew6082/groundball>
 
+### [YouTube Channel Searcher and Playlist Maker](https://github.com/DiscoStew6082/youtube-channel-searcher-and-playlist-maker) — local-first metadata search
+
+A small browser app that imports one channel's public YouTube metadata through the official API, stores it locally in SQLite, searches titles/descriptions/tags, and builds temporary playlist queues from matching results.
+
+What it demonstrates:
+
+- **Privacy-conscious integration:** no scraping, video downloads, transcripts, or account access.
+- **Useful product loop:** import, search, inspect, queue.
+- **Tested local app:** FastAPI, Jinja, SQLite, httpx, pytest, and GitHub Actions.
+
+Repo: <https://github.com/DiscoStew6082/youtube-channel-searcher-and-playlist-maker>
+
 ## Current focus
 
 Building practical AI systems that make model behavior inspectable: grounded answers, reliable fallbacks, provenance, evals, accessibility, and local-first automation.
