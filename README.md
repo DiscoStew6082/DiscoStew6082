@@ -1,9 +1,3 @@
-# Stewart Emberton
-
-AI/LLM systems builder focused on grounded generation, eval gates, provenance, local-first agents, and accessibility-aware workflows. Former Microsoft Escalation Engineer.
-
-## Public proof
-
 ### [Groundball](https://github.com/DiscoStew6082/groundball) — eval-gated local AI over structured data
 
 Groundball is a local-first baseball analytics assistant that answers MLB history questions with DuckDB-backed facts, visible SQL, provenance metadata, stat-claim verification, and deterministic release gates.
@@ -16,18 +10,6 @@ What it demonstrates:
 - **Local-first AI workflow:** Python, FastAPI, DuckDB, Typer, Gradio, pytest, and local/open-weight model integration.
 
 Repo: <https://github.com/DiscoStew6082/groundball>
-
-### [YouTube Channel Searcher and Playlist Maker](https://github.com/DiscoStew6082/youtube-channel-searcher-and-playlist-maker) — local-first metadata search
-
-A small browser app that imports one channel's public YouTube metadata through the official API, stores it locally in SQLite, searches titles/descriptions/tags, and builds temporary playlist queues from matching results.
-
-What it demonstrates:
-
-- **Privacy-conscious integration:** no scraping, video downloads, transcripts, or account access.
-- **Useful product loop:** import, search, inspect, queue.
-- **Tested local app:** FastAPI, Jinja, SQLite, httpx, pytest, and GitHub Actions.
-
-Repo: <https://github.com/DiscoStew6082/youtube-channel-searcher-and-playlist-maker>
 
 ### [ObviousSaveMD](https://github.com/DiscoStew6082/ObviousSaveMD) — native macOS Markdown editor
 
