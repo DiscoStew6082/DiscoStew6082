@@ -1,28 +1,26 @@
-### [Groundball](https://github.com/DiscoStew6082/groundball) — eval-gated local AI over structured data
+I'm Stewart, an AI engineer building practical tools around local models, coding agents, evaluation, and accessibility.
 
-Groundball is a local-first baseball analytics assistant that answers MLB history questions with DuckDB-backed facts, visible SQL, provenance metadata, stat-claim verification, and deterministic release gates.
+Before working independently, I spent more than 10 years at Microsoft as an Escalation Engineer working on complex Exchange Server issues. That experience shapes how I build: reproduce the problem, understand the failure, and verify the fix.
 
-What it demonstrates:
+[Blog and experiments](https://discostew.dev) · [LinkedIn](https://www.linkedin.com/in/stewart-emberton-ab80b39/)
 
-- **Grounded generation:** LLM prose is constrained by typed routing, source rows, and dataset manifests.
-- **Eval-gated releases:** deterministic CI checks guard supported questions, unsupported cases, SQL visibility, and provenance coverage.
-- **Audit-ready answers:** responses expose SQL templates, row evidence, checksums, license metadata, route metadata, and review queues.
-- **Local-first AI workflow:** Python, FastAPI, DuckDB, Typer, Gradio, pytest, and local/open-weight model integration.
+**Open-source contributions**
 
-Repo: <https://github.com/DiscoStew6082/groundball>
+I contribute to [oMLX](https://github.com/jundot/omlx), an inference server for Apple Silicon. My merged contributions include:
 
-### [ObviousSaveMD](https://github.com/DiscoStew6082/ObviousSaveMD) — native macOS Markdown editor
+- [Model-owned batch cache conversion](https://github.com/jundot/omlx/pull/3188), fixing how custom model caches enter batched inference.
+- [Batching under scheduler contention](https://github.com/jundot/omlx/pull/2752), adjusting scheduling when multiple requests compete with speculative decoding.
+- [DeepSeek V4 prefill optimization](https://github.com/jundot/omlx/pull/2563), skipping redundant indexer scoring when every pooled row already fits.
 
-A SwiftUI/AppKit desktop editor that keeps Markdown as plain text, builds a Finder-launchable `.app`, and treats hostile file intake as a first-class design boundary.
+**Selected projects**
 
-What it demonstrates:
+[Ground Ball](https://github.com/DiscoStew6082/groundball)  
+A local query engine for historical MLB data. Natural-language questions and structured recipes compile into validated query plans and execute against DuckDB. Results include the exact SQL, parameters, and source fingerprints. The primary query path is deterministic and runs offline without an LLM.
 
-- **Native macOS UX:** SwiftUI app shell with AppKit `NSTextView` editing behavior.
-- **File-safety boundaries:** rejects symlinks, special files, oversized files, NUL bytes, and invalid UTF-8 before loading content.
-- **Tested desktop edge cases:** Swift Testing coverage for document state, stale async opens, save flows, and paste behavior.
+[PTT Dictation](https://github.com/DiscoStew6082/ptt-dictation)  
+A Windows dictation app with local speech recognition and live text insertion in supported applications. Built with C# and .NET, with Parakeet models behind a replaceable transcription interface and a CPU fallback.
 
-Repo: <https://github.com/DiscoStew6082/ObviousSaveMD>
+[ObviousSaveMD](https://github.com/DiscoStew6082/ObviousSaveMD)  
+A native macOS Markdown editor built with SwiftUI and AppKit. Plain-text files, conservative file loading, and tests for document state and save behavior.
 
-## Current focus
-
-Building practical AI systems that make model behavior inspectable: grounded answers, reliable fallbacks, provenance, evals, accessibility, and local-first automation.
+My current work centers on local inference performance, model evaluation, reliable agent workflows, and tools that make computers easier to use.
